@@ -3,6 +3,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from datetime import datetime
 
+import time
+
+time.sleep(8)
+
 app = FastAPI(title="Backend API")
 
 # Configure CORS for frontend communication
@@ -14,7 +18,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-router = APIRouter(prefix="/_/backend")
+router = APIRouter()
 
 
 class Message(BaseModel):

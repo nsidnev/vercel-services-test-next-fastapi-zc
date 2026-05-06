@@ -1,0 +1,21 @@
+{
+  "env": {
+      "VERCEL_PYTHON_ON_HIVE": "1"
+  },
+  "build": {
+    "env": {
+      "VERCEL_PYTHON_ON_HIVE": "1"
+    }
+  },
+  "experimentalServices": {
+    "frontend": {
+      "entrypoint": "frontend",
+      "routePrefix": "/",
+      "framework": "nextjs"
+    },
+    "backend": {
+      "entrypoint": "backend",
+      "routePrefix": "/_/backend"
+    }
+  }
+}
